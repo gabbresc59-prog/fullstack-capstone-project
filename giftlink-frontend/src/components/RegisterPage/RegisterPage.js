@@ -1,9 +1,9 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
 import "./RegisterPage.css";
 import {urlConfig} from "giftlink-frontend/src/config.js";
 import {useAppContext} from "giftlink-frontend/context/AuthContext.js";
-import {useNavigate} from `react-router-dom`;
+import {useNavigate} from "react-router-dom";
 
 function RegisterPage() {
 
