@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 
 import "./RegisterPage.css";
-import {urlConfig} from "../config.js";
+import {urlConfig} from "../../config.js";
 import {useAppContext} from "../../context/AuthContext.js";
 import {useNavigate} from "react-router-dom";
 
