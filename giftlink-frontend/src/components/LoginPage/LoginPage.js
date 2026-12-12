@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 import "./LoginPage.css";
 import {urlConfig} from "../../config.js";
 import {useAppContext} from "../../context/AuthContext.js";
