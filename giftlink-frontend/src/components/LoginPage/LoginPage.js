@@ -26,12 +26,13 @@ function LoginPage() {
     }, [navigate]);
 
     // insert code here to create handleLogin function and include console.log
-    const handleLogin = async () => {
+    const handleLogin = async (e) => {
+        //e.preventDefault();
         console.log("Inside handleLogin");
         
         try {
             //first task
-            const response = await fetch('${urlConfig.backendUrl}/api/auth/login', {
+            const res = await fetch(`${urlConfig.backendUrl}/api/auth/login`, {
     		   //{{Insert code here}} //Task 7: Set method
                 method: 'POST',
                //{{Insert code here}} //Task 8: Set headers
@@ -46,7 +47,7 @@ function LoginPage() {
                     password: password,
                 })
             });
-            const json = await response.json();
+            const json = await res.json();
             if (json.authtoken) {
                 sessionStorage.setItem('auth-token', json.authtoken);
                 sessionStorage.setItem('name', json.userName);
